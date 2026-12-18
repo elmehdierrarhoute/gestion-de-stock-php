@@ -1,0 +1,403 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  display: flex;
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ── navbar ── */
+
+nav.topnav {
+  width: 220px;
+  min-height: 100vh;
+  background: #1e293b;
+  flex-shrink: 0;
+  padding: 24px 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+nav.topnav .nav-brand {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  padding: 0 20px 20px;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 8px;
+}
+
+nav.topnav .nav-links a {
+  display: block;
+  padding: 10px 20px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 6px;
+  margin: 2px 8px;
+  transition: background 0.15s, color 0.15s;
+}
+
+nav.topnav .nav-links a:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+/* ── face ── */
+
+.page-wrap {
+  flex: 1;
+  padding: 32px 40px;
+  max-width: 1100px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* ── ajouter.php ── */
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 4px;
+  margin-top: 16px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="password"],
+select {
+  width: 100%;
+  max-width: 380px;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #1e293b;
+  background: #fff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+select {
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  margin-top: 20px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #3b82f6;
+  color: #fff;
+  transition: background 0.15s;
+}
+
+input[type="submit"]:hover {
+  background: #2563eb;
+}
+
+input[type="submit"][name="retour"] {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  margin-left: 8px;
+}
+
+input[type="submit"][name="retour"]:hover {
+  background: #e2e8f0;
+}
+
+/* ── liste.php ── */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  margin-top: 16px;
+}
+
+thead tr,
+tr:first-child {
+  background: #f8fafc;
+}
+
+td, th {
+  padding: 11px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  text-align: left;
+}
+
+tr:first-child td {
+  font-weight: 600;
+  font-size: 13px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:not(:first-child):hover td {
+  background: #f8fafc;
+}
+
+/* ── button.php ── */
+
+a.btn {
+  display: inline-block;
+  padding: 5px 12px;
+  margin: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+a.btn:hover {
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+a.btn-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+a.btn-edit {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+a.btn-detail {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* ── Add button (form submit) ── */
+
+form > input[type="submit"][name="ajouter"] {
+  margin-bottom: 4px;
+  background: #0f172a;
+  color: #fff;
+}
+
+form > input[type="submit"][name="ajouter"]:hover {
+  background: #1e293b;
+}
+
+.section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin: 28px 0 10px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.dash-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    text-decoration: none;
+    color: #1e293b;
+    transition: border-color 0.15s, transform 0.15s;
+}
+
+.dash-card:hover {
+    border-color: #94a3b8;
+    transform: translateY(-2px);
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.card-desc {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Base style for all messages */
+p.alert,
+p.green,
+p.red {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+p.alert {
+    display: block;
+    background-color: #169c47cf;
+    padding: 12px 16px;
+    margin: 15px 0;
+}
+
+p.green,
+p.red {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 0;
+    min-width: 10px;
+    text-align: center;
+}
+
+
+p.green {
+    background-color: #169c47cf;
+}
+
+p.red {
+    background-color: #ff0000cf;
+}
+td {
+  text-align: center;
+}
+
+/* Style the file input */
+input[type="file"] {
+    font-size: 14px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+
+input[type="file"]::file-selector-button {
+    background-color: #0f172a; /* same style as your "Ajouter" button */
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.statut {
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: #dbeafe; /* light blue background */
+    color: #2563eb; /* blue text */
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+    text-align: center;
+}
+
+table {
+    overflow: visible;
+}
+
+.form-layout {
+  display: flex;
+  gap: 0;
+  align-items: flex-start;
+}
+
+.primary-col {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  min-width: 280px;
+}
+
+.extra-col {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding-left: 2rem;
+  margin-left: 2rem;
+  border-left: 1.5px solid #ccc;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.field label {
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.field input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.form-footer {
+  margin-top: 1.5rem;
+}
+
+td:has(a) {
+  width: 200px;
+}
+
+td a {
+    color: inherit;
+    text-decoration: none;
+}
+
